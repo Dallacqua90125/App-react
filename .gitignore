@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.expo/
+.expo-shared/
+web/dist/
+mobile/dist/
+*.log
+.env
+.env.local
+web/.env
+mobile/.env
+.DS_Store
+*.apk
+*.aab
+.idea/
+.vscode/
+coverage/

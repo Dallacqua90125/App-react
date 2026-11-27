@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "ReservaFácil",
+    "slug": "reservafacil",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "reservafacil",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.reservafacil.mobile"
+    },
+    "android": {
+      "package": "app.reservafacil.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#E8F1EF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ],
+    "extra": {
+      "supabaseUrl": "https://wxsafjswlrjklfkmhatk.supabase.co",
+      "supabaseAnonKey": "sb_publishable_bmMl3Vdshqxhd__7QnChaQ_fNhaPp0d",
+      "eas": {
+        "projectId": "6efb1279-6665-4678-aef0-e41e6857f656"
+      }
+    },
+    "owner": "yan90125"
+  }
+}
