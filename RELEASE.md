@@ -9,9 +9,7 @@ Este documento concentra tudo que a banca precisa para configurar, testar e publ
 
 ## 1. Membros do grupo
 
-1. **[NOME COMPLETO DO MEMBRO 1]**
-2. **[NOME COMPLETO DO MEMBRO 2]**
-3. **[NOME COMPLETO DO MEMBRO 3]** *(se houver)*
+Yan Rogério Dall'Acqua Rodrigues
 
 ---
 
