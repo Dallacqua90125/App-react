@@ -192,27 +192,3 @@ Baixe o arquivo e anexe à entrega (ou coloque em `mobile/dist/reservafacil-prev
 Instalação no Android: habilite “fontes desconhecidas” e abra o APK.
 
 > Observação: o build na nuvem exige conta Expo e alguns minutos. O código-fonte mobile já está 100% funcional via Expo Go mesmo antes do APK.
-
----
-
-## 9. Checklist de entrega acadêmica
-
-- [x] Código-fonte Web (React)
-- [x] Código-fonte Mobile (React Native / Expo)
-- [x] Banco real (Supabase PostgreSQL) + Auth + RLS
-- [x] Release com logins de teste e fluxo de aprovação
-- [x] Configuração EAS para APK
-- [ ] Nomes completos dos membros preenchidos neste arquivo e no README
-- [ ] APK gerado e anexado após `eas build` (conta Expo do grupo)
-
----
-
-## 10. Problemas comuns
-
-| Sintoma | Solução |
-|---|---|
-| “Invalid API key” / client vazio | Confira `.env` e reinicie `npm run dev` / `expo start` |
-| Login ok, mas perfil/role vazios | Rode `schema.sql` (trigger de profile) e `seed.sql` |
-| Admin não vê menu Admin | Confirme `profiles.role = 'admin'` para o usuário |
-| Cadastro pede confirmação de e-mail | Desative Confirm email no Auth do Supabase |
-| Reserva não aparece no admin | Usuário precisa estar autenticado; status deve ser `pending` |
