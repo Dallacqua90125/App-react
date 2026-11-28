@@ -3,8 +3,6 @@
 Versão: **1.0.0**  
 Data: **2026-11-16**
 
-Este documento concentra tudo que a banca precisa para configurar, testar e publicar o projeto.
-
 ---
 
 ## 1. Membros do grupo
