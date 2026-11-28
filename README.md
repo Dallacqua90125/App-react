@@ -8,11 +8,7 @@ Sistema acadêmico de **reservas de salas e recursos** (laboratórios, salas de 
 
 ## Membros do grupo
 
-> Substitua pelos nomes completos de todos os integrantes.
-
-1. **[NOME COMPLETO DO MEMBRO 1]**
-2. **[NOME COMPLETO DO MEMBRO 2]**
-3. **[NOME COMPLETO DO MEMBRO 3]** *(se houver)*
+Yan Rogério Dall'Acqua Rodrigues
 
 ## Funcionalidades principais
 
